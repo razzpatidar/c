@@ -45,7 +45,7 @@ filename.exe
 
 Simple C projects will be added here as I learn.
 
-- [Simple Calculator](week4/calculator.c) — A basic calculator app made in Week 4.
+- [Simple Calculator](week_4/calculatorApp.c) — A basic calculator app made in Week 4.
 
 ## 🤝 Thank You
 
